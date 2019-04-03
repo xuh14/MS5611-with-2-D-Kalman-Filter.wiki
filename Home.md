@@ -19,3 +19,6 @@ In real testing, this approach of fusing the accelerometer has failed. The reaso
 controller is added into the update equation. By using last stage barometer's raw altitude data as the estimation and the 
 current state as the measurement data, a P controller can be used to adjust the smoothness of the data using the error, 
 measurement - estimation, times the adjustable gain. In the program, 0.1 is used.
+
+Cost & Power consumption:
+
