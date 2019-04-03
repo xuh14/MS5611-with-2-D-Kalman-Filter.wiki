@@ -32,6 +32,14 @@ controller is added into the update equation. By using last stage barometer's ra
 current state as the measurement data, a P controller can be used to adjust the smoothness of the data using the error, 
 measurement - estimation, times the adjustable gain. In the program, 0.1 is used.
 
-## Cost & Power consumptions:
-![](https://github.com/xuh14/MS5611-with-2-D-Kalman-Filter/blob/master/MS5611_KAL/cost%20power.PNG)
+## Cost & Power consumption:
+Cost:
+Arduino Uno - $11.86
+MS5611 - $14
+Total cost: $25.86
+
+Power consumption:
+Arduino - 23μA
+MS5611 - 12.5μA
+Total: 35.5μA
 
