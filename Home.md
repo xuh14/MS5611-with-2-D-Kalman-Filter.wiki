@@ -45,3 +45,5 @@ Arduino - 23μA
 MS5611 - 12.5μA
 Total: 35.5μA
 
+## Demo Video:
+<video src="https://github.com/xuh14/MS5611-with-2-D-Kalman-Filter/blob/master/MS5611_KAL/demo.mp4" width="320" height="200" controls preload></video>
