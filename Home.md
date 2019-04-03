@@ -6,10 +6,10 @@ Altitude can be calculated from barometric equation below(from wiki.)
 
 The specific application focus for this library is to generate a steady altitude data from I2C connection with 
 data processing to help implement the altitude hold feature of a Multiroter. From some pre-acknowledgement, altitude generated from MS5611 raw pressure data has a standard deviation of 0.1m while the tested result has standard deviation of 0.2m. The data, as shown below, has the trend of a normal distribution around the mean value. Therefore, for steady control of a multiroter, some filters will be needed to process the raw data to prevent the multiroter from jumping up and down. 
-https://github.com/xuh14/MS5611-with-2-D-Kalman-Filter/blob/master/MS5611_KAL/o.PNG
+![](https://github.com/xuh14/MS5611-with-2-D-Kalman-Filter/blob/master/MS5611_KAL/o.PNG)
 
 Raw data is displayed as blue line while Kalman and Array output are displayed as red and green separately. Here, the circular array filter uses the mean of the array as the output, which the array size can be set by user. Kalman filter is also implemented to make use of the accelerometer that most multiroter has onboard. The equations used for Kalman filter is shown below. 
-https://github.com/xuh14/MS5611-with-2-D-Kalman-Filter/blob/master/MS5611_KAL/kalman.PNG
+![](https://github.com/xuh14/MS5611-with-2-D-Kalman-Filter/blob/master/MS5611_KAL/kalman.PNG)
 
 Here, acceloremter is intended to be used as an estimation of the current altitude from equation X = Vo*t+ 1/2*a*t^2. The 
 system equation of the Kalman implementation is a 1-d equation that only contains acceleratio update but not velocity. 
