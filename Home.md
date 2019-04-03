@@ -10,7 +10,7 @@ Altitude can be calculated from barometric equation below(from wiki.)
 
 ## Goals:
 
-However, because many chips like MS5611 even though have relatively high pressure measurement accuracy, the raw altitude output calculated from the equation can not be trusted fro applications such as multiroter altitude control due to its fluctuations. Therefore, The specific task for this library is to generate a steady altitude data from I2C connection with 
+However, because many chips like MS5611 even though have relatively high pressure measurement accuracy, the raw altitude output calculated from the equation can not be trusted for applications such as multiroter altitude control due to its fluctuations. Therefore, The specific task for this library is to generate a steady altitude data from I2C connection with 
 data processing to help implement the altitude hold feature of a Multiroter.
 
 ## Steps and Test Output:
