@@ -1,10 +1,10 @@
 Welcome to the MS5611-with-2-D-Kalman-Filter wiki!
 
- Barometer-MS5611 is a chip that measures the atmoshphere pressure data that can achieve accuracy of 0.012 mbar.
- * Altitude can be calculated from barometric equation below(from wiki.)
- *
+ Barometer-MS5611 is a chip that measures the atmosphere pressure data that can achieve accuracy of 0.012 mbar.
+ Altitude can be calculated from barometric equation below(from wiki.)
+
  * The specific application focus for this library is to generate a steady altitude data from I2C connection with 
- * data processing to help implement the altitude hold feature of a multiroter. 
+ * data processing to help implement the altitude hold feature of a Multiroter. 
  * 
  * From some pre-acknowledgement, altitude generated from MS5611 raw pressure data has a standard deviation of 0.1m while the
  * tested result has standard deviation of 0.2m. The data, as shown below, has the trend of a normal distribution around the 
@@ -22,5 +22,5 @@ Welcome to the MS5611-with-2-D-Kalman-Filter wiki!
  * In real testing, this approach of fusing the accelerometer has failed. The reason is mainly due to signal noise in discrete
  * signal processing as the drift altitude or velocity will be cumulative and has drift of 1m every 3s. Instead, a P
  * controller is added into the update equation. By using last stage barometer's raw altitude data as the estimation and the 
- * current state as the measument data, a P controller can be used to adjust the smoothness of the data using the error, 
+ * current state as the measurement data, a P controller can be used to adjust the smoothness of the data using the error, 
  * measurement - estimation, times the adjustable gain. In the program, 0.1 is used.
