@@ -30,7 +30,7 @@ Users will need to provide pre-calculated velocity into the function.
 In real testing, this approach of fusing the accelerometer has failed. The reason is mainly due to signal noise in discrete signal processing as the drift altitude or velocity will be cumulative and has drift of 1m every 3s. Instead, a P
 controller is added into the update equation. By using last stage barometer's raw altitude data as the estimation and the 
 current state as the measurement data, a P controller can be used to adjust the smoothness of the data using the error, 
-measurement - estimation, times the adjustable gain. In the program, 0.1 is used. The resulted output is shown as above red lines.
+measurement - estimation, times the adjustable gain. In the program, 0.1 is used. The resulted output is shown as above red lines. It can be seen that Kalman output has less latency while maintaining the smoothness compared with the array output. Here, because the processing time of the Kalman algorithm will not change even when P gain for Kalman is altered by user, Kalman output would be a better choice than the circular array derived that processing time for array will increase when increases the size for better performance.
 
 ## Cost & Power consumption:
 Cost:
